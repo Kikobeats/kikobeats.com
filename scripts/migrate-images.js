@@ -10,8 +10,8 @@ const sharp = require('sharp')
 const mime = require('mime')
 const path = require('path')
 
-const got = require('@kikobeats/got').extend({
-  timeout: 8000,
+const got = require('got').default.extend({
+  timeout: { request: 8000 },
   responseType: 'buffer'
 })
 
