@@ -21,7 +21,6 @@
     "@commitlint/cli": "latest",
     "@commitlint/config-conventional": "latest",
     "@kikobeats/content-type": "latest",
-    "@kikobeats/got": "11",
     "@octokit/rest": "latest",
     "cssnano": "latest",
     "cssnano-preset-advanced": "latest",
@@ -30,6 +29,7 @@
     "git-authors-cli": "latest",
     "github-generate-release": "latest",
     "github-slugger": "1",
+    "got": "16",
     "gray-matter": "latest",
     "mime": "3",
     "nano-staged": "latest",
@@ -46,7 +46,7 @@
     "zx": "latest"
   },
   "engines": {
-    "node": ">= 20"
+    "node": ">= 22.12"
   },
   "scripts": {
     "build": "NODE_ENV=production JEKYLL_ENV=production bundle exec jekyll build --verbose --trace",
@@ -60,7 +60,7 @@
     "release": "git-authors-cli && git add package.json && standard-version -a",
     "release:github": "github-generate-release",
     "release:tags": "git push --follow-tags origin HEAD:master",
-    "test": "node --test test/numbers.test.js && bundle exec ruby test/terminal_test.rb"
+    "test": "node --test test/*.test.js && bundle exec ruby test/terminal_test.rb"
   },
   "private": true,
   "license": "MIT",
